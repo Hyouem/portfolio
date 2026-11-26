@@ -1,0 +1,460 @@
+{
+  "certificates": [
+    {
+      "id": "90A06O4Z",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/90A06O4Z.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/8RcUe3w3vTHDVfWFik75MdHPa7ZXBqx_umEgmjw4lM8/f:webp/h:120/q:80/L3RyYWNrcy83ZjhjNWVmOS0xNmRiLTQyYTMtYjVkNS0xMTE0YjU5MWY0MmYucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "9RDEDCSF",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/9RDEDCSF.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://hermes.dio.me/tracks/b59fc09f-4d67-4fcd-b4ec-3aeb7b11a654.png",
+      "kind": "credencial"
+    },
+    {
+      "id": "F844SVGM",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/F844SVGM.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/_KS-rLlHKM_OQty1m4BWL8EzbH584h7dxCADrkTqtDE/f:webp/h:120/q:80/L3RyYWNrcy9mNTcyZDdhNi00NGZkLTRhYmQtYjc1Ny04OTFhYmE3OTM0NTEucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "GOP4TQR9",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/GOP4TQR9.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/fuNAa2Q2yIHrRpXvnQE86Fbny4g5Y4uqukhX-39CwVY/f:webp/h:120/q:80/L3RyYWNrcy85YzNkZmQzYi1hODMyLTRiYWMtOTM4MC1lNWI3ZGUyYmUxNDAucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "HQUGINEJ",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/HQUGINEJ.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/fmurnmImYsLpbR26s6Rsrxi82t-6iYqTlwkJGBzm0mI/f:webp/h:120/q:80/L3RyYWNrcy8yMzk0ODU4NS1iZTdmLTRlZjctODQxNi1iOGUwYWFhYWYyZjcucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "BH4KTLRI",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/BH4KTLRI.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/dZkPyFnVJoc-omqwRWJPbrBoFxTdVOn-qcZGozxO5OE/f:webp/h:120/q:80/L3RyYWNrcy9lNTRmYWQ4NC01ZDcwLTRmNTUtYjhjYS01YjMwOGNjZDUzOWIucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "O2JNRQ78",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/O2JNRQ78.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/QiKZwwG6MHqy-zBa5OwIrHckmx_VHG3FePSRSLHAyt0/f:webp/h:120/q:80/L3RyYWNrcy8wMjVkNGQ0Ny02MjhlLTQzMGMtYjljNS1hMTExNTkwN2I5MGQucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "GAHAER1N",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/GAHAER1N.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/2Ta15xVlAHFzgUZ0CsEkb6_j20UKGteRBKuEXOuiQMw/f:webp/h:120/q:80/L3RyYWNrcy84ZTNmOTllYy05ODMxLTQzZDctOGI2OC1mMjVjOGEyZDU3MGYucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "UTHML2VA",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/UTHML2VA.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/68BpwSpV4B8xfXd-1zDRCZuyetfxONA0P6-WEvx9EKk/f:webp/h:120/q:80/L3RyYWNrcy9kMmI2MDQ4Ny0wMjExLTRkOTAtYTA2NC1kOGM3YTdhMDc0MGUucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "F3QM8MXT",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/F3QM8MXT.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/wcNQ2hjJnQLbCr5FEX-tCJQNF_Ywe9t5Btcsr_fGH8s/f:webp/h:120/q:80/L3RyYWNrcy80YzIxOTcwYy1iMmJiLTQxMWUtYTkyYy0zZGM1N2I5MGVlZjYucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "W5IKOZOC",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/W5IKOZOC.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/xpg727feOCFHSMAL25KWbqwBMk3omWspkWlx3TqMbJU/f:webp/h:120/q:80/L3RyYWNrcy9jZmVjZGRiOC04ODljLTQwM2YtOGVkYi01NzcxYjk3ZTk4MmYucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "Y84AZXBC",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/Y84AZXBC.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/XeSGwYIOI2Xvl-7_WTEcgvxCHX-BBwsBtkI5fY7ParU/f:webp/h:120/q:80/L3RyYWNrcy80ZGViNDBkZS03ZmI2LTQyMjktYTZhNS05NzE4NTM4MWQ1NzcucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "9LPW3F0J",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/9LPW3F0J.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/N3ET28fsUKPyJZb6mh6vdqhVziWjbk3xPNlE_velBWs/f:webp/h:120/q:80/L3RyYWNrcy85NzIyOTdkYy00MzU3LTRhZjQtYWJlYS04OWEzODg1M2E5NDkucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "JFTSNDIC",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/JFTSNDIC.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/xpWTGnn4RjIc_gIhamGj3fAej0xL4IDTIHx5ngdZc5E/f:webp/h:120/q:80/L3RyYWNrcy9hNjY4NmFhOC1kYWYzLTQyNmUtYWU4ZC1kNDgxZTVhOTI1MjAucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "6UWX8RPX",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/6UWX8RPX.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/kWC6SXqjlSjfntRsakCW1eF81MlAVGRKK7nQYjlgGm0/f:webp/h:120/q:80/L3RyYWNrcy9iOTYzMTE1Yi02NWZjLTQ3MGItYjg3Yi1lOTg4MjUxYjhhMjEucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "LJHNP9UY",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/LJHNP9UY.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/KIwdxM7_x0DPiyrnNEBcio7DYZDqtaSz2G4OPaSsLgs/f:webp/h:120/q:80/L3RyYWNrcy9kYTYwNDFhOS04MGVmLTQwOWUtYmQ1MC01ZTdiZTRkZmFkZjYucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "5VJYPCBC",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/5VJYPCBC.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/fa0gvCd0huOU-oqW51SQ4wHDvLsUFpqYTwzY_8rMQos/f:webp/h:120/q:80/L3RyYWNrcy84OTdhMjVmMS0wYjdjLTQ5ZmYtYTA1MC0wNDkwYzI2OGZjYmUucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "GIHD4HX1",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/GIHD4HX1.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/_ImeVq2qMIfyFkoYC-epZ9o-1X9soGtq69WUykqhiL4/f:webp/h:120/q:80/L3RyYWNrcy81NWU3MDQwZi03NzViLTQ3ZTUtYThmYi02OWQwMDJjYTE3YTkucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "MRFNTR19",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/MRFNTR19.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/JdBTHUCmNxrrJUiTJ2Xr3uCb3ERnBFWVbLU0kZlfxpY/f:webp/h:120/q:80/L3RyYWNrcy85NzdkMWI0MS01ODg4LTQ0ZDctOGU0Yy01N2QyMzQ4NzQ4ZGMucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "EJEKZA4Y",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/EJEKZA4Y.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/OTzqoUcfTvgJRGhPlCoXZXzVWpFQB5yO-pygSZ_CTv8/f:webp/h:120/q:80/L3RyYWNrcy9iMTkzMDhmZi05NDMxLTQ4ZTktOWM3Yi01Y2YwMWRkNWVjMjQucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "CLIEO8EF",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/CLIEO8EF.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/71AmI9yoXiFuH0_QYFfKIbExbbNrgzH40oWhWqB2H3s/f:webp/h:120/q:80/L3RyYWNrcy9iOWIyOTczZS1iMmJlLTRiZjAtYjZiMi01N2E2YzgzNTRhOTUucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "STWAS8YG",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/STWAS8YG.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/ScMAMfeLjX-rPRfi9TbSI-coemrOWDARhyuRTk_cjIw/f:webp/h:120/q:80/L3RyYWNrcy81ZDU1YTRlYy1lZjM0LTQyMjItODMwZi0xOGRlYTgzYmEzOTMucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "AY8VHMHV",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/AY8VHMHV.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/QGBMU101QN38cA6c6M9ukxMZvjWMsUrEyHXYR7AAf2s/f:webp/h:120/q:80/L3RyYWNrcy9hNzM2ZWY0Mi0wZDJmLTQwNzktYWRiNC0yNWM1NWM4NWJhMmIucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "MSHLPEBI",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/MSHLPEBI.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/gcIZrPVWZpLDOTz1dV7gyHeympu0yaFhcsd2q82h2mk/f:webp/h:120/q:80/L3RyYWNrcy80NmFjNTIyYi1mZjNlLTRmNzMtYjQ3My1jZmU2MzRjMjZkYWMucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "O2D5UHWI",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/O2D5UHWI.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/2hiHbjh7Xa9vaAv8YMT6_tVvXlG5JPuVedPtTOgz1ec/f:webp/h:120/q:80/L3RyYWNrcy9jZTgzNjMxNy03NDMwLTQxOWQtODUwZS05ZDExM2U2MDdiMmUucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "AVULMTZZ",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/AVULMTZZ.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/yy6sKyMBqxiVgT2DkB-OBj1pEWkmSSmDoD0BaiR607k/f:webp/h:120/q:80/L3RyYWNrcy9iYzQ1NDE0OC02ZTcyLTQwNDctOTVjYy1kNTE2NzA2YWU0MDUucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "OCSTAZLL",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/OCSTAZLL.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/YMKQk8fKtE8p-F9s4dgwkY4nlTlBbLc1pWMvcQ1tYz4/f:webp/h:120/q:80/L3RyYWNrcy8yMjVlZmZjMy1hNGM0LTQ0ZTktYmE3Zi01M2NhYWFmZmJjZWMucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "ZJVT7EJ9",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/ZJVT7EJ9.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/QYlbU3zpuBO8SpI_PgQe-sce6lVI0IGqVXO1xiV17Cw/f:webp/h:120/q:80/L3RyYWNrcy9hMTE0YWE3NC04NTRhLTQ1NWItODE2OS1kYzkxNTc3MTJiMjcucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "BGSFJW3G",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/BGSFJW3G.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/hWN2rh53w8c6-JU4FLIyRThJfLRl6QtcYcusl0s3jTo/f:webp/h:120/q:80/L3RyYWNrcy80N2M2MTkxMS0zMmJmLTQzMjQtYTI0OS0xMjRkNGYzM2QwM2YucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "X4DSV7RY",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/X4DSV7RY.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/ri_NMqo6vH93pSC22ONBF3xtY0QUgBvOdjQF4h_0Vkc/f:webp/h:120/q:80/L3RyYWNrcy8wNzUzNTM3Ny00MWIxLTQ1YzUtYTgwZi00MmFjZjdmMTNmNTYucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "P1LFWE34",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/P1LFWE34.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/sDPcJPR3Ajrj21tfosd5qVMRnHKDlMqpinBbUWRMAHA/f:webp/h:120/q:80/L3RyYWNrcy9lNmVmNDYwMi1mNGUyLTRiYzctOWMwZS0yY2YzMDRiYTNmYzcucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "CKJUFGZ0",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/CKJUFGZ0.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/3jJz8tbTBy1I5GugkvmkOtyLDgGCmo3fe4-slvgFGIk/f:webp/h:120/q:80/L3RyYWNrcy9kNTEwODAzMi0xMzViLTQ4Y2QtYjVlYy05ZDU2YjEwYzM2YjAucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "NHPDLIL4",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/NHPDLIL4.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/cZNfCLCDOAZCEHNI_TPTvpcN-cali0g-L-Bnux8wYuE/f:webp/h:120/q:80/L3RyYWNrcy9mNzQ1MWJkNy04YTAzLTQ2NjMtYWY0MC1kMTcxNzA2N2UzYmQucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "6OAXCRFU",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/6OAXCRFU.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/Xl98YWbvhhAF2MJhHva1jjFf-NNKiYP86uVUHeJpj6U/f:webp/h:120/q:80/L3RyYWNrcy84MmI1NWE0OC1kOTlmLTRjZDItYjJhMC1hNjc0N2JkYjM5YzUucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "2N2VULK1",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/2N2VULK1.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/6kkzJSWcBhgkDWVOFyJ3rtGrK6OHSdwc1MuLCJAxQRM/f:webp/h:120/q:80/L3RyYWNrcy85N2M0N2FkYy1jZDljLTQwNDgtOWZlZC1hNTY5YmUxNTE5YTMucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "VDHDUBLI",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/VDHDUBLI.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/vnzGSzh0uOOz6LLL2qKYLyomM0Tiqf0FgqJsF84zEN4/f:webp/h:120/q:80/L3RyYWNrcy84OThlZjJjNi1kZDg3LTRiNjktYjBjNC04MGUzNjU4ZTU5ZWQucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "L5BG1R32",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/L5BG1R32.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/pBHaFl1IUpdnfiqOUNfzwoeh2Sldpbmf_19f5pW2vr8/f:webp/h:120/q:80/L3RyYWNrcy9hMWYyNzk1ZC04MjU5LTQyNWItODIzMi1jZDlhNTY4MmY1MTEucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "JGQSECGZ",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/JGQSECGZ.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/BSGRQ3w0Bb_kiQZDDG_l888JhIP6uLuojz5Y8jKNzDA/f:webp/h:120/q:80/L3RyYWNrcy9iYzU1YzE4ZC00ZTA2LTQ1ZWItYjFlNS03OWUzMDhhOWI3YmQucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "OM6MY2ND",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/OM6MY2ND.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/6OLTuYrQBpJsmGHnq7HVhnsBd4vrgOWL-oZ_7x3P4Wo/f:webp/h:120/q:80/L3RyYWNrcy9mNDg5YmY2YS04N2QxLTRhNDItOTNkMi0zY2Q4ZjVhOTVlMTMucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "POYC40KD",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/POYC40KD.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/NwaP7nhyvMggm3g0udzMtAz0ack6ZPNYaqxemRbaILM/f:webp/h:120/q:80/L3RyYWNrcy82MzE2YzRiZS1kMzM1LTQxNDAtOWY3OS0yMjQzYjNkN2RlNzMucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "3APFMC1Y",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/3APFMC1Y.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/wS5Rcl6qT7Qzb96jcpKbtaxvk3K1QmbDPEFOrM4Fzps/f:webp/h:120/q:80/L3RyYWNrcy9kMjFiZDczNy1lZTRhLTRhODctODkxYS0zNTgxNzQ1MDk0NmEucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "XZRKGILM",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/XZRKGILM.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/i0GjD0jwH7BGvLc18GfBugOllx6SnbyTr-CuTVbTyXA/f:webp/h:120/q:80/L3RyYWNrcy84Zjk0OGZhOC1jYzQ2LTRkZmUtOTk5Ni02NzZlMzljNTdmYzQucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "QNDEFYY8",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/QNDEFYY8.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/x7b_MuhmYIJNrfaC4ylPlonl2iva9KtnP2Y07e3yFrE/f:webp/h:120/q:80/L3RyYWNrcy83NTUyMmVmNi00Y2RjLTQzNjktYWUwYy0zMGNmNjhjZDM3ZDcucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "CQRANUIS",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/CQRANUIS.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/Ypa0a_wYeZqQ_cKqtU1uiwbYknySjeGRUmwnQ8gVHqg/f:webp/h:120/q:80/L3RyYWNrcy9iZjZjOWIwYS0wY2FjLTRkMjYtYTIzNy00NWVmODlkZDgwYjIucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "LN4RGXF4",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/LN4RGXF4.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/0oZ3rvm63UDiHP-IbWyVBaC5R8cUxF_JcqtTvyGdHvA/f:webp/h:120/q:80/L3RyYWNrcy8wOWI2NGMyZS1lNzE5LTRiNWYtOGQyMi1hMzY3OWIyYzFjZGQucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "SJDQV04V",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/SJDQV04V.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/wqFNFD1_7AKN1MpbZvurY1cUcpUXQ2ELMfW5Bi9R8VM/f:webp/h:120/q:80/L3RyYWNrcy9lN2MzZjVkNy0yMTEwLTQ3N2YtYmYxMS0wNjg3MjQzMjZjYzEucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "66MBUSNQ",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/66MBUSNQ.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/OHrJtmlMFWalaK_YrAnUm1n3K2YlCzSRv_yn6BPUb30/f:webp/h:120/q:80/L3RyYWNrcy81ODllMWU0Ny0xNTY4LTQ5MWMtOGM4MC1hZGQ2YTZmZWVlNTEucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "QIZUFRMM",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/QIZUFRMM.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/W6Z-2zohBDfZ1U1ULeJJwYyLxaWHmP7FuTtB4rMqRyY/f:webp/h:120/q:80/L3RyYWNrcy8xNTU1ODQ2Ny02YjgxLTQ3ODAtODQzOS02N2EyZjU0NjBmMjgucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "QJQU3MKG",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/QJQU3MKG.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/YgG_HnKvxYVU2_xHw8BwPepJpQ6Pp-rqeIhW9gybitk/f:webp/h:120/q:80/L3RyYWNrcy82NDhlZjA4MC02YzRiLTRlNTQtYmY3Mi0zNGY2MjAzMGYzNTAucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "UPQQCYST",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/UPQQCYST.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/B3Vh8nHb0EUR9iM-IDcpDa_5AA5CT9N_BOSEPQCl_c4/f:webp/h:120/q:80/L3RyYWNrcy83M2MyNDE1Mi1hZWY0LTRhNTEtOTYyMS03MDEzZGEwYjZkZmQucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "UJQWPYEV",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/UJQWPYEV.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/5Tu3wluAPJGaz4O2OMi9U4UmgqDhyOt0mHDWChdrJVM/f:webp/h:120/q:80/L3RyYWNrcy8wZmMyNWM0Ni01ZDcwLTRkNTYtOWQ5MS1kY2Q4NGYxMmIxOGMucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "FTO0JMKH",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/FTO0JMKH.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/CG1YY_kSMMEy2YJy6ZGB2WV3lLrDmwdUK9vDeT_nCrI/f:webp/h:120/q:80/L3RyYWNrcy85MTYyODY3Ny1jODAxLTQ5ZmItOTA2MS0wMjI3MjJhNmFmZDAucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "TRZR5RFH",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/TRZR5RFH.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/XH3JbkyumWIdOs9Tk0f1WxIcR7fdgrT5qOJVjvm4sM0/f:webp/h:120/q:80/L3RyYWNrcy85MjJmMTJmNC0yZjhkLTRlYWMtYTRiZC05YTM5NmJkNDhjYzkucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "PF4X9LKA",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/PF4X9LKA.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/qYKg6mmuI2Yl5N_woBql7jJPTVogQMmJsG_SAgS2QKQ/f:webp/h:120/q:80/L3RyYWNrcy80MTQ3OTQyMi00ODk3LTRjNWUtYmJiNy1kMDE0OTk3YjIyNjQucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "C2THKNFO",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/C2THKNFO.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/W41nwdXwRyOukz1841VUPaEdoiPn5f1-iKmKR4eUxUs/f:webp/h:120/q:80/L3RyYWNrcy8yNTBhNGVmMy05OGI3LTQyMWYtYjBhZi0wZDRhYTU3YWI2ZDgucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "0TJMUXUP",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/0TJMUXUP.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/KjTkBc7HVT1RnXuHFK7Ac20AxMKyItzq03z2otccVVg/f:webp/h:120/q:80/L3RyYWNrcy85ODkxMmViMi04ZWUxLTRjNDEtOGRiYS1mZTJmNjQwYWQwZGQucG5n",
+      "kind": "credencial"
+    },
+    {
+      "id": "SHONRDNZ",
+      "issuer": "DIO",
+      "url": "https://hermes.dio.me/certificates/SHONRDNZ.pdf",
+      "title": "Abrir certificado DIO",
+      "image": "https://assets.dio.me/pcofidrxurbpvkmkdAp-a85xese21phcoft6txFGfrk/f:webp/h:120/q:80/L3RyYWNrcy9lMDk0ZWFiNy0wYTQ2LTRmZWYtOTI1Yi1hZDMxMWZjZWVjNjEucG5n",
+      "kind": "credencial"
+    }
+  ]
+}

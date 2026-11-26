@@ -1,0 +1,76 @@
+[
+  {
+    "name": "financas-pessoais-ia",
+    "family": "dashboard",
+    "pinned": "https://github.com/Hyouem/financas-pessoais-ia/blob/e81d5972e46d533d1e9615f4f0ba67657904604e/docs/images/funcionamento.png"
+  },
+  {
+    "name": "microsservicos-rabbitmq-jobs",
+    "family": "messaging",
+    "pinned": "https://github.com/Hyouem/microsservicos-rabbitmq-jobs/blob/7f97f3b4ac2643fc5818d9f205113e511d8f7f1b/docs/images/funcionamento.png"
+  },
+  {
+    "name": "task-manager-api",
+    "family": "rest",
+    "pinned": "https://github.com/Hyouem/task-manager-api/blob/673ae469380c2ad958f934c4bb766542d873aa5e/docs/images/funcionamento.png"
+  },
+  {
+    "name": "crud-upload-arquivos-api",
+    "family": "files",
+    "pinned": "https://github.com/Hyouem/crud-upload-arquivos-api/blob/d99c3fc3fec4964031f6be613bab0df5b4c487a8/docs/images/funcionamento.png"
+  },
+  {
+    "name": "encurtador-urls-analytics",
+    "family": "rest",
+    "pinned": "https://github.com/Hyouem/encurtador-urls-analytics/blob/5abcbacc023f9dd2334226ba73cc9f73e44cc6d7/docs/images/funcionamento.png"
+  },
+  {
+    "name": "calculadora-imc-java",
+    "family": "cli"
+  },
+  {
+    "name": "validador-senhas-java",
+    "family": "cli"
+  },
+  {
+    "name": "jogo-adivinhacao-java",
+    "family": "cli"
+  },
+  {
+    "name": "lista-tarefas-cli-csv",
+    "family": "cli"
+  },
+  {
+    "name": "simulador-conta-bancaria",
+    "family": "cli"
+  },
+  {
+    "name": "dashboard-estudos",
+    "family": "dashboard",
+    "pinned": "https://github.com/Hyouem/dashboard-estudos/blob/532589101823586ef6c232ffb3ce38fdb04f406b/docs/images/funcionamento.png"
+  },
+  {
+    "name": "watchlist-acoes",
+    "family": "dashboard"
+  },
+  {
+    "name": "encurtador-links",
+    "family": "rest"
+  },
+  {
+    "name": "rabbitmq-jobs-microservices",
+    "family": "messaging"
+  },
+  {
+    "name": "docker-manager-backend",
+    "family": "infra"
+  },
+  {
+    "name": "email-report-microservice",
+    "family": "cloud"
+  },
+  {
+    "name": "ai-assistant-java",
+    "family": "ai"
+  }
+]

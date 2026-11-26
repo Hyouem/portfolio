@@ -1,0 +1,31 @@
+name: Qualidade portfolio
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node qa/sync.test.mjs && node qa/live.test.mjs && python3 qa/test_dio.py
+      - run: node scripts/verify.mjs && node scripts/build.mjs
+      - run: npm ci --prefix qa --no-audit --no-fund
+      - run: npm exec --prefix qa -- playwright install --with-deps chromium
+      - run: npm test --prefix qa
+      - run: npm run audit --prefix qa
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: portfolio-quality-report
+          path: |
+            qa/test-results/
+            qa/reports/lighthouse/
+          if-no-files-found: ignore

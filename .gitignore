@@ -1,0 +1,7 @@
+
+/dist/
+/qa/node_modules/
+/qa/test-results/
+/qa/playwright-report/
+/qa/reports/
+/qa/.lighthouseci/

@@ -1,0 +1,80 @@
+[
+  {
+    "name": "financas-pessoais-ia",
+    "family": "dashboard",
+    "file": "assets/evidencias/v11/financas-pessoais-ia.png",
+    "source": "https://github.com/Hyouem/financas-pessoais-ia/blob/e81d5972e46d533d1e9615f4f0ba67657904604e/docs/images/funcionamento.png"
+  },
+  {
+    "name": "microsservicos-rabbitmq-jobs",
+    "family": "messaging",
+    "file": "assets/evidencias/v11/microsservicos-rabbitmq-jobs.png",
+    "source": "https://github.com/Hyouem/microsservicos-rabbitmq-jobs/blob/7f97f3b4ac2643fc5818d9f205113e511d8f7f1b/docs/images/funcionamento.png"
+  },
+  {
+    "name": "task-manager-api",
+    "family": "rest",
+    "file": "assets/evidencias/v11/task-manager-api.png",
+    "source": "https://github.com/Hyouem/task-manager-api/blob/673ae469380c2ad958f934c4bb766542d873aa5e/docs/images/funcionamento.png"
+  },
+  {
+    "name": "crud-upload-arquivos-api",
+    "family": "files",
+    "file": "assets/evidencias/v11/crud-upload-arquivos-api.png",
+    "source": "https://github.com/Hyouem/crud-upload-arquivos-api/blob/d99c3fc3fec4964031f6be613bab0df5b4c487a8/docs/images/funcionamento.png"
+  },
+  {
+    "name": "encurtador-urls-analytics",
+    "family": "rest",
+    "file": "assets/evidencias/v11/encurtador-urls-analytics.png",
+    "source": "https://github.com/Hyouem/encurtador-urls-analytics/blob/5abcbacc023f9dd2334226ba73cc9f73e44cc6d7/docs/images/funcionamento.png"
+  },
+  {
+    "name": "calculadora-imc-java",
+    "family": "cli",
+    "file": "assets/evidencias/v11/calculadora-imc-java.png",
+    "source": "https://github.com/Hyouem/calculadora-imc-java/blob/156b2ce582d8b72b18baf3fca285a7955ded9f32/docs/images/funcionamento.png"
+  },
+  {
+    "name": "validador-senhas-java",
+    "family": "cli",
+    "file": "assets/evidencias/v11/validador-senhas-java.png",
+    "source": "https://github.com/Hyouem/validador-senhas-java/blob/4eeccb434a8c43febe9abb4c7c8ef1172c3055b9/docs/images/funcionamento.png"
+  },
+  {
+    "name": "jogo-adivinhacao-java",
+    "family": "cli",
+    "file": "assets/evidencias/v11/jogo-adivinhacao-java.png",
+    "source": "https://github.com/Hyouem/jogo-adivinhacao-java/blob/74f689d0ada7129f876df8452257a07af7a3b1d5/docs/images/funcionamento.png"
+  },
+  {
+    "name": "lista-tarefas-cli-csv",
+    "family": "cli",
+    "file": "assets/evidencias/v11/lista-tarefas-cli-csv.png",
+    "source": "https://github.com/Hyouem/lista-tarefas-cli-csv/blob/9738e02365f53e795f16188c4a16508ff69c4850/docs/images/funcionamento.png"
+  },
+  {
+    "name": "simulador-conta-bancaria",
+    "family": "cli",
+    "file": "assets/evidencias/v11/simulador-conta-bancaria.png",
+    "source": "https://github.com/Hyouem/simulador-conta-bancaria/blob/1f12c6b6e08c9df207de5464e96f04e5d804eaca/docs/images/funcionamento.png"
+  },
+  {
+    "name": "dashboard-estudos",
+    "family": "dashboard",
+    "file": "assets/evidencias/v11/dashboard-estudos.png",
+    "source": "https://github.com/Hyouem/dashboard-estudos/blob/532589101823586ef6c232ffb3ce38fdb04f406b/docs/images/funcionamento.png"
+  },
+  {
+    "name": "watchlist-acoes",
+    "family": "dashboard",
+    "file": "assets/evidencias/v11/watchlist-acoes.png",
+    "source": "https://github.com/Hyouem/watchlist-acoes/blob/91696879253b426e9390ed0401b72a2118e1e930/docs/images/funcionamento.png"
+  },
+  {
+    "name": "encurtador-links",
+    "family": "rest",
+    "file": "assets/evidencias/v11/encurtador-links.png",
+    "source": "https://github.com/Hyouem/encurtador-links/blob/5d8f176883445acc93e182cdd0d6f89f54398258/docs/images/funcionamento.png"
+  }
+]

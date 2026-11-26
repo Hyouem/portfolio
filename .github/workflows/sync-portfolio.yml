@@ -1,0 +1,68 @@
+name: Sincronizar portfolio
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: midnight-catalog-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node qa/sync.test.mjs && node qa/live.test.mjs && python3 qa/test_dio.py
+      - name: Sincronizar repositorios e capturas
+        run: node scripts/sync.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Preparar ferramentas
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y poppler-utils
+          npm ci --prefix qa --no-audit --no-fund
+          npm exec --prefix qa -- playwright install --with-deps chromium
+      - name: Consultar perfil publico DIO
+        run: node qa/discover-dio.mjs "$RUNNER_TEMP/dio-public.html"
+      - name: Recuperar certificados e titulos verificaveis
+        run: python3 scripts/sync-dio.py
+        env:
+          DIO_PROFILE_HTML: ${{ runner.temp }}/dio-public.html
+      - name: Validar catalogos e build
+        run: |
+          node scripts/verify.mjs
+          node scripts/build.mjs
+          npm test --prefix qa
+      - name: Publicar apenas dados e capturas alterados
+        id: publish
+        run: |
+          git add -- data/github.json data/certificates.json data/showcase-v11.json assets/evidencias/v11
+          if git diff --cached --quiet; then echo 'Sem alteracoes.'; echo 'changed=false' >> "$GITHUB_OUTPUT"; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: sync public portfolio catalogs'
+          git push origin HEAD:main
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+      - name: Deploy hook opcional
+        if: steps.publish.outputs.changed == 'true'
+        env:
+          VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -n "$VERCEL_DEPLOY_HOOK" ]; then
+            case "$VERCEL_DEPLOY_HOOK" in https://api.vercel.com/v1/integrations/deploy/*) ;; *) echo 'Hook invalido'; exit 1;; esac
+            curl --fail --silent --show-error --max-time 30 -X POST "$VERCEL_DEPLOY_HOOK" >/dev/null
+          else
+            echo 'Sem deploy hook: o site publicado consulta os snapshots do GitHub com fallback local.'
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sync-playwright-report
+          path: qa/test-results/
+          if-no-files-found: ignore
